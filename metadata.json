@@ -1,0 +1,6 @@
+{
+  "name": "Kubik — Rubik's Cube Solver",
+  "description": "Free, open-source 2x2 and 3x3 Rubik's cube solver with live camera scanning, interactive 3D visualization, layer-by-layer guidance, exact algorithms, explanations, and alternatives.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": []
+}
